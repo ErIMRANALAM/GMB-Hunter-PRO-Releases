@@ -2,16 +2,16 @@
 
 <img src="assets/logo.png" alt="GMB Hunter PRO Logo" width="92" />
 
-# GMB Hunter PRO (`v2.6.8`)
+# GMB Hunter PRO (`v2.6.9`)
 
 **Autonomous B2B Lead Radar, Contact Enrichment, Digital Audit & Multichannel Outreach Suite for Windows**
 
-[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.6.8-4338ca?style=for-the-badge)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/tag/v2.6.8)
-[![Total Downloads](https://img.shields.io/github/downloads/ErIMRANALAM/GMB-Hunter-PRO-Releases/total?style=for-the-badge&color=0d9488&label=Downloads&v=2.6.8)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases)
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-10143b?style=for-the-badge&logo=windows)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/tag/v2.6.8)
+[![Latest Release](https://img.shields.io/badge/Latest%20Release-v2.6.9-4338ca?style=for-the-badge)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/tag/v2.6.9)
+[![Total Downloads](https://img.shields.io/github/downloads/ErIMRANALAM/GMB-Hunter-PRO-Releases/total?style=for-the-badge&color=0d9488&label=Downloads&v=2.6.9)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-10143b?style=for-the-badge&logo=windows)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/tag/v2.6.9)
 [![Verified](https://img.shields.io/badge/Updates-SHA--256%20Verified-16a34a?style=for-the-badge)](#release-integrity--auto-updates)
 
-[**Download v2.6.8 Installer (`Setup_GMB_Hunter_PRO_v2.6.8.exe`)**](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.8/Setup_GMB_Hunter_PRO_v2.6.8.exe) &nbsp;•&nbsp; [Release Notes (`v2.6.8`)](#whats-new-in-v268) &nbsp;•&nbsp; [Feature Tour](#visual-product-tour) &nbsp;•&nbsp; [Quick Install](#quick-install-on-windows) &nbsp;•&nbsp; [FAQ](#frequently-asked-questions)
+[**Download v2.6.9 Installer (`Setup_GMB_Hunter_PRO_v2.6.9.exe`)**](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.9/Setup_GMB_Hunter_PRO_v2.6.9.exe) &nbsp;•&nbsp; [Release Notes (`v2.6.9`)](#whats-new-in-v269) &nbsp;•&nbsp; [Feature Tour](#visual-product-tour) &nbsp;•&nbsp; [Quick Install](#quick-install-on-windows) &nbsp;•&nbsp; [FAQ](#frequently-asked-questions)
 
 <br />
 
@@ -25,21 +25,21 @@
 
 **GMB Hunter PRO** turns Google Maps searches into enriched, qualified B2B pipelines without juggling browser extensions, separate email scrapers, spreadsheets, or external CRMs. Install once via the Windows Setup wizard, extract leads across one or dozens of cities in sequence, inspect digital deficits, generate localized outreach pitches, and manage deals through a unified desktop workspace.
 
-> **Binary-Only Public Distribution**: Application source code is maintained privately in `ErIMRANALAM/GMB-Hunter-PRO`. This repository hosts **official compiled Windows Setup installers (`Setup_GMB_Hunter_PRO_v2.6.8.exe`), SHA-256 checksums, and `latest.json` update manifests** for one-click installation and verified in-app auto-updates.
+> **Binary-Only Public Distribution**: Application source code is maintained privately in `ErIMRANALAM/GMB-Hunter-PRO`. This repository hosts **official compiled Windows Setup installers (`Setup_GMB_Hunter_PRO_v2.6.9.exe`), SHA-256 checksums, and `latest.json` update manifests** for one-click installation and verified in-app auto-updates.
 
-<a id="whats-new-in-v268"></a>
-## Latest Release: `v2.6.8` (Current)
+<a id="whats-new-in-v269"></a>
+## Latest Release: `v2.6.9` (Current)
 
 | Artifact | Details |
 | :--- | :--- |
-| **Windows Setup Wizard** | [`Setup_GMB_Hunter_PRO_v2.6.8.exe`](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.8/Setup_GMB_Hunter_PRO_v2.6.8.exe) (`43.2 MiB` / `45,255,390` bytes) |
-| **SHA-256 Digest** | `4cfc6624d662b39ed05f0308f25ea1bef43cb2ba28b4bc8791c2a9a0dd1b5967` ([`.sha256`](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.8/Setup_GMB_Hunter_PRO_v2.6.8.exe.sha256)) |
-| **Update Manifest** | [`latest.json`](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.8/latest.json) |
+| **Windows Setup Wizard** | [`Setup_GMB_Hunter_PRO_v2.6.9.exe`](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.9/Setup_GMB_Hunter_PRO_v2.6.9.exe) (`43.3 MiB` / `45,443,368` bytes) |
+| **SHA-256 Digest** | `e86c780bbe0b6fe425eef819147a517c58fe72436bcac99d2289a1ac9aca84f3` ([`.sha256`](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.9/Setup_GMB_Hunter_PRO_v2.6.9.exe.sha256)) |
+| **Update Manifest** | [`latest.json`](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.9/latest.json) |
 
-**Highlights in `v2.6.8`**:
-- **MySQL Sync Reliability**: Fixed campaign delete mirroring to join WhatsApp messages against `leads.source_id`, ensured PyMySQL connections always close in `finally:` blocks, replaced implicit `is_full_row` heuristics with explicit `full_row=True`, and unified repo auto-sync hooks via `run_auto_sync()`.
-- **CRM & Settings Hygiene**: Restored `update_lead_crm(..., next_followup_at=None)` leaving existing schedules unchanged (translating HTTP JSON `null` at the route boundary), stripped read-only `has_*` flags before persisting WhatsApp settings, reused `_mask_config_secrets()` for IMAP/MySQL responses, and standardized `request.get_json(silent=True) or {}`.
-- **TLS Audits, Outreach & Cache-Busting**: Caught `urllib.error.URLError` wrapping `ssl.SSLError` for accurate TLS certificate failure audits, handled legacy `"link"` mode in Auto-Bump, deduplicated WhatsApp group CSV/vCard download logic, bumped JS cache-busters (`outreach.js?v=2.10.1`, `app.js?v=3.2.1`), and aligned documentation version references.
+**Highlights in `v2.6.9`**:
+- **Security & Settings Hardening**: Masked `auth_pass` on `GET`/`POST /api/proxy/config` (resolving masked bullets in `/api/proxy/test`), allowlisted proxy config keys and direct `WhatsAppOutreachProvider.save_config()` writes, stripped stale `has_*` flags, and standardized `request.get_json(silent=True) or {}` across all routes.
+- **WhatsApp, Dedup & MySQL Parity**: Preserved prior live-verified `valid`/`invalid` WhatsApp statuses on offline checks; synced MySQL `outreach_logs` / `whatsapp_messages` reassignment and campaign counters during dedup merges; prevented `uniq_leads_source` lookup collisions (`ORDER BY (source_id = %s) DESC, id ASC`), cleared `deal_notes` on `full_row=True`, added legacy `whatsapp_messages.source_id` migration, and ensured every PyMySQL helper closes in `finally:`.
+- **Audits, Updater & Build Guards**: Added `certifi` CA bundle support and accurate HTTP status/latency reporting on `HTTPError` (instead of `"Connection timeout"`), trimmed `agency_link` in audit reports, hardened manifest fallback asset-name validation, cleaned stale `dist/GMB_Hunter_PRO/` builds, guarded `--skip-build` against stale installers, and bumped `app.js?v=3.2.2`.
 
 ---
 
@@ -153,19 +153,19 @@ Every workspace ships with an offline, searchable **User Manual** (`?`), shortcu
 <a id="quick-install-on-windows"></a>
 ## Quick Install on Windows
 
-### Step 1 — Download the `v2.6.8` Setup Wizard
-1. Download [**`Setup_GMB_Hunter_PRO_v2.6.8.exe`**](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.8/Setup_GMB_Hunter_PRO_v2.6.8.exe) directly (or open the [**Latest Release**](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/latest) page).
-2. Optionally download **`Setup_GMB_Hunter_PRO_v2.6.8.exe.sha256`** to verify file integrity locally.
+### Step 1 — Download the `v2.6.9` Setup Wizard
+1. Download [**`Setup_GMB_Hunter_PRO_v2.6.9.exe`**](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.9/Setup_GMB_Hunter_PRO_v2.6.9.exe) directly (or open the [**Latest Release**](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/latest) page).
+2. Optionally download **`Setup_GMB_Hunter_PRO_v2.6.9.exe.sha256`** to verify file integrity locally.
 
 ### Step 2 — Optional Checksum Verification (PowerShell)
 ```powershell
-Get-FileHash .\Setup_GMB_Hunter_PRO_v2.6.8.exe -Algorithm SHA256
-Get-Content .\Setup_GMB_Hunter_PRO_v2.6.8.exe.sha256
+Get-FileHash .\Setup_GMB_Hunter_PRO_v2.6.9.exe -Algorithm SHA256
+Get-Content .\Setup_GMB_Hunter_PRO_v2.6.9.exe.sha256
 ```
-Confirm the hash matches `4cfc6624d662b39ed05f0308f25ea1bef43cb2ba28b4bc8791c2a9a0dd1b5967` before launching the installer.
+Confirm the hash matches `e86c780bbe0b6fe425eef819147a517c58fe72436bcac99d2289a1ac9aca84f3` before launching the installer.
 
 ### Step 3 — Run Setup & Launch
-Run the downloaded installer wizard (`Setup_GMB_Hunter_PRO_v2.6.8.exe`), choose your destination folder, and launch **GMB Hunter PRO** from the Start Menu or Desktop shortcut.
+Run the downloaded installer wizard (`Setup_GMB_Hunter_PRO_v2.6.9.exe`), choose your destination folder, and launch **GMB Hunter PRO** from the Start Menu or Desktop shortcut.
 
 ### System Requirements
 
@@ -217,8 +217,8 @@ Inside **GMB Hunter PRO** (`Setting -> App Updates & Releases`), the built-in up
 
 <div align="center">
 
-**[Download GMB Hunter PRO v2.6.8](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.8/Setup_GMB_Hunter_PRO_v2.6.8.exe)** &nbsp;|&nbsp; **[Release Notes (`v2.6.8`)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/tag/v2.6.8)** &nbsp;|&nbsp; **[View All Versions](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases)**
+**[Download GMB Hunter PRO v2.6.9](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/download/v2.6.9/Setup_GMB_Hunter_PRO_v2.6.9.exe)** &nbsp;|&nbsp; **[Release Notes (`v2.6.9`)](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases/tag/v2.6.9)** &nbsp;|&nbsp; **[View All Versions](https://github.com/ErIMRANALAM/GMB-Hunter-PRO-Releases/releases)**
 
-<sub>GMB Hunter PRO `v2.6.8` — Official Windows Installer Releases</sub>
+<sub>GMB Hunter PRO `v2.6.9` — Official Windows Installer Releases</sub>
 
 </div>
